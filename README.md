@@ -10,7 +10,7 @@ I enjoy building projects, participating in hackathons, and continuously improvi
 
 ### 🚀 About Me
 
-💡 I'm passionate about problem-solving, building meaningful projects, and exploring how technology  can make a difference.
+💡 I'm passionate about problem-solving and building meaningful projects.
 
 💻 Exploring DSA, Full-Stack Development and new technologies.
 
