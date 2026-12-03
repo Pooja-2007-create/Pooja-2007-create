@@ -10,12 +10,17 @@ I enjoy building projects, participating in hackathons, and continuously improvi
 
 ### 🚀 About Me
 
-- 🎓 Pursuing Computer Science Engineering.
-- 💻 Practising Data Structures and Algorithms using C++.
-- 🌐 Exploring Full-Stack Web Development.
-- 🏆 Participating in hackathons and collaborative projects.
-- 🌱 Currently improving my problem-solving and development skills.
-- 🎯 Goal: Become a skilled software engineer.
+💡 I'm passionate about problem-solving, building meaningful projects, and exploring how technology  can make a difference.
+
+💻 Exploring DSA, Full-Stack Development and new technologies.
+
+🚀 Love participating in hackathons and building real-world solutions.
+
+🎯 Working towards becoming a skilled software engineer.
+
+My philosophy: Learn something new, build something meaningful, and get a little better every day!
+
+
 
 ---
 ### 💻 Tech Stack
