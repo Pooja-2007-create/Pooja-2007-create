@@ -75,13 +75,6 @@ A React-based book application featuring reusable components, favourites and boo
 ---
 ⭐ Check out my repositories to explore more of my work!
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pooja-2007-create&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pooja-2007-create&layout=compact&theme=tokyonight)
-
----
 
 ### 🤝 Connect With Me
 
