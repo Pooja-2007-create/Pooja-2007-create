@@ -46,7 +46,7 @@ I enjoy building projects, participating in hackathons, and continuously improvi
 
 - Participated in multiple hackathons.
 - Worked on collaborative software projects.
-- Contributed to technical events through Tezos Nexus.
+
 
 ---
 
@@ -83,5 +83,8 @@ A React-based book application featuring reusable components, favourites and boo
 - GitHub: [@Pooja-2007-create](https://github.com/Pooja-2007-create)
 
 ---
+### 🔥 GitHub Streak
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=Pooja-2007-create&theme=tokyonight)](https://git.io/streak-stats)
+---
 ⭐ *Learning, Building, Improving — one step at a time.*
